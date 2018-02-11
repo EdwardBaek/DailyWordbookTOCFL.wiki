@@ -8,4 +8,5 @@
 * Level 4 - 3455 words
 * Level 5 - 3004 words
 Total   - 8014 words
+
 (May include duplicated words and words order is random.)
