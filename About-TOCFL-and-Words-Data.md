@@ -11,3 +11,28 @@
 * Total   - 8,014 words
 
 (May include duplicated words and words order is random.)
+
+
+> Check and update word list. Above words list is different with [Official Reference](http://www.sc-top.org.tw/english/download.php)
+
+
+## Word List Data Form
+
+```
+{
+  "version":0.1,
+  "language":"zh-hant",
+  "tag":"TOCFL",
+  "count":507,
+  "data":[
+           {
+             "Word":"成績",
+             "Sound":"chéngjī",
+             "Level":"Level 1",
+             "Class":"(N)",
+             "Explain":"grade(at school), academic record, achievement"
+           },
+           ...
+         ]
+}
+```
