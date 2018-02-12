@@ -1,0 +1,34 @@
+## Core Feature and Requirement/Specification
+- Words List by each Level(1 - 5 Level)
+  - [ ] Simple Words List for all words at each level
+- Words List To Memorize words(from Score) which user answered wrong, or user did know in Quiz(New words)
+  - [ ] Present words list from record by param(Words List set)
+  - Words List with memorizing helper
+  - [ ] Hide and show up meaning and sound part by click
+- Quiz
+  - Quiz-new: Quiz words from New words(New Words in the list)
+    - [ ] Select new words randomly
+    - [ ] No duplicated words
+    - [ ] Has 3 incorrect and 1 correct answer in each question, and also it has I don't know or not sure 
+    - [ ] No duplicated answer in each question
+    - [ ] Present Quiz-re by param(Quiz set)
+  - Quiz-re: Quiz words which user answered wrong or user did know in Quiz for new words)
+  - Score: Present correct and incorrect answers from the Quiz
+    - [ ] Present score
+    - [ ] Present correct and incorrect answer list
+      - [ ] Has text: word and meaning(short format)
+    - Link to Simple Words List
+      - [ ] Transfer Words List set to Words List and Link to Quiz-re
+    - Link to Quiz-re
+      - [ ] Transfer Quiz set to Quiz and Link to Quiz-re
+- Record
+  - Quiz Record: same as Score by each Quiz
+    - [ ] Simple List for Record
+  - Link to Quiz-re
+
+- Registration
+- Login
+- Logout
+- Management of Quiz Record Data
+  - [ ] Use Localstorage
+  - [ ] Connect to Firebase as Database
