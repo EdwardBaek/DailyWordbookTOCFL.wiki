@@ -1,6 +1,9 @@
 ## Core Feature and Requirement/Specification
 - Words List by each Level(1 - 5 Level)
-  - [ ] Simple Words List for all words at each level
+  - [x] Simple Words List for all words at each level
+    - [ ] Lazy loading or Display by each 100 items
+  - [ ] CSS - Decoration
+    
 - Words List To Memorize words(from Score) which user answered wrong, or user did know in Quiz(New words)
   - [ ] Present words list from record by param(Words List set)
   - Words List with memorizing helper
@@ -9,7 +12,7 @@
   - Quiz-new: Quiz words from New words(New Words in the list)
     - [ ] Select new words randomly
     - [ ] No duplicated words
-    - [ ] Has 3 incorrect and 1 correct answer in each question, and also it has I don't know or not sure 
+    - [ ] Has 3 incorrect and 1 correct answer to each question, and also it has I don't know or not sure 
     - [ ] No duplicated answer in each question
     - [ ] Present Quiz-re by param(Quiz set)
   - Quiz-re: Quiz words which user answered wrong or user did know in Quiz for new words)
