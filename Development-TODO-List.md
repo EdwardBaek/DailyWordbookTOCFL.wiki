@@ -1,9 +1,9 @@
 ## Core Feature and Requirement/Specification
 - Words List by each Level(1 - 5 Level)
-  - [x] Simple Words List for all words at each level
-    - [ ] Lazy loading or Display by each 100 items
-  - [ ] CSS - Decoration
-    
+  - [ ] Lazy loading or Display words to reduce client load
+  - [x] Simple Words Card List for all words at each level
+  - [x] Flip Style Word Card List
+    - [x] CSS - Decoration   
 - Words List To Memorize words(from Score) which user answered wrong, or user did know in Quiz(New words)
   - [ ] Present words list from record by param(Words List set)
   - Words List with memorizing helper
@@ -36,5 +36,5 @@
   - [ ] Use Localstorage
   - [ ] Connect to Firebase as Database
 - Testing
-  - [ ] set the test
-  - [ ] first testing
+  - [x] set the test
+  - [x] First testing
