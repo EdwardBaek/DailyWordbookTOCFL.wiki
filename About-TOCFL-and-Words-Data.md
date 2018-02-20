@@ -26,11 +26,12 @@
   "count":507,
   "data":[
            {
-             "Word":"成績",
-             "Sound":"chéngjī",
-             "Level":"Level 1",
-             "Class":"(N)",
-             "Explain":"grade(at school), academic record, achievement"
+             "index": 1,
+             "word":"成績",
+             "sound":"chéngjī",
+             "level":"Level 1",
+             "class":"(N)",
+             "explain":"grade(at school), academic record, achievement"
            },
            ...
          ]
