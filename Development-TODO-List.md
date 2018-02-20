@@ -1,6 +1,8 @@
 ## Core Feature and Requirement/Specification
 - Words List by each Level(1 - 5 Level)
   - [ ] Lazy loading or Display words to reduce client load
+  - [x] Load word data from memory when reloading
+  - [ ] Load word data from Localstorage when reloading
   - [x] Simple Words Card List for all words at each level
   - [x] Flip Style Word Card List
     - [x] CSS - Decoration   
