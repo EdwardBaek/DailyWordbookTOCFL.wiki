@@ -1,15 +1,23 @@
 ## Core Feature and Requirement/Specification
+
+- UX/UI
+  - Navigator
+  - [ ] CSS Design and Decoration
+
 - Words List by each Level(1 - 5 Level)
-  - [ ] Lazy loading or Display words to reduce client load
+  - [x] Lazy loading or Display words to reduce client load
   - [x] Load word data from memory when reloading
-  - [ ] Load word data from Localstorage when reloading
+  - [x] Load word data from Localstorage when reloading
   - [x] Simple Words Card List for all words at each level
   - [x] Flip Style Word Card List
-    - [x] CSS - Decoration   
+    - [x] CSS - Decoration 
+  - [ ] Making Card by Directive as Module
+  
 - Words List To Memorize words(from Score) which user answered wrong, or user did know in Quiz(New words)
   - [ ] Present words list from record by param(Words List set)
   - Words List with memorizing helper
   - [ ] Hide and show up meaning and sound part by click
+
 - Quiz
   - Quiz-new: Quiz words from New words(New Words in the list)
     - [ ] Select new words randomly
@@ -31,12 +39,21 @@
     - [ ] Simple List for Record
   - Link to Quiz-re
 
-- Registration
-- Login
-- Logout
+- Management of User/User Data
+  - Registration
+    - Third Party Registeration
+    - [ ] Google
+    - [ ] Facebook
+  - Login
+  - Logout
+  - Data management staregy
+
 - Management of Quiz Record Data
   - [ ] Use Localstorage
   - [ ] Connect to Firebase as Database
+  - [ ] Data set Design
+
 - Testing
-  - [x] set the test
+  - [x] Set the test
   - [x] First testing
+  - [ ] Mock Http test
