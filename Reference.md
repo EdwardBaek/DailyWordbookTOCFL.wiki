@@ -23,6 +23,11 @@
 * Refer [Code Craft - Unit Test by Asim](https://codecraft.tv/courses/angular/unit-testing/overview/)
 
 ## HTML&CSS
+
+### CSS Transitions & Anmiations
+
+* Refer [Learn to Code Advanced HTML & CSS-Lesson 8 Transitions & Animations](https://learn.shayhowe.com/advanced-html-css/transitions-animations/)
+
 ### Card Flip
 
 * Refer [Intro to CSS 3D transforms By David DeSandro](http://desandro.github.io/3dtransforms/docs/card-flip.html)
