@@ -4,19 +4,27 @@
   - Navigator
   - [ ] CSS Design and Decoration
 
+- Word Card
+  - [x] CSS - Decoration
+  - Card Type
+    - [x] Manage Types in better way
+    - [x] Simple: Show all data 
+    - [x] Show and hide 
+    - [x] Flip Style Word Card List (Double-Sided)  
+  - [X] Making Card by Directive as Component
+  - [X] Use Ng Animation
+
 - Words List by each Level(1 - 5 Level)
   - [x] Lazy loading or Display words to reduce client load
   - [x] Load word data from memory when reloading
   - [x] Load word data from Localstorage when reloading
-  - [x] Simple Words Card List for all words at each level
-  - [x] Flip Style Word Card List
-    - [x] CSS - Decoration 
-  - [ ] Making Card by Directive as Module
+  - [x] Load word data only when a level is changed
+  - [ ] Move to top
   
-- Words List To Memorize words(from Score) which user answered wrong, or user did know in Quiz(New words)
-  - [ ] Present words list from record by param(Words List set)
+- Words List To Memorize words(from Score) which user answered wrong, or a user did know in Quiz(New words)
+  - [ ] Present words list from a record by param(Words List set)
   - Words List with memorizing helper
-  - [ ] Hide and show up meaning and sound part by click
+  
 
 - Quiz
   - Quiz-new: Quiz words from New words(New Words in the list)
