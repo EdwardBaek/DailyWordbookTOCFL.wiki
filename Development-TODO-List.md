@@ -19,7 +19,7 @@
   - [x] Load word data from memory when reloading
   - [x] Load word data from Localstorage when reloading
   - [x] Load word data only when a level is changed
-  - [ ] Move to top
+  - [x] Move to top
   
 - Words List To Memorize words(from Score) which user answered wrong, or a user did know in Quiz(New words)
   - [ ] Present words list from a record by param(Words List set)
@@ -33,7 +33,7 @@
     - [ ] Has 3 incorrect and 1 correct answer to each question, and also it has I don't know or not sure 
     - [ ] No duplicated answer in each question
     - [ ] Present Quiz-re by param(Quiz set)
-  - Quiz-re: Quiz words which user answered wrong or user did know in Quiz for new words)
+  - Quiz-re: Quiz words which user answered wrong or the user did know in Quiz for new words)
   - Score: Present correct and incorrect answers from the Quiz
     - [ ] Present score
     - [ ] Present correct and incorrect answer list
