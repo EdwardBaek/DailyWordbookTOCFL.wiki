@@ -28,20 +28,20 @@
 
 - Quiz
   - Quiz-new: Quiz words from New words(New Words in the list)
-    - [ ] Select new words randomly
-    - [ ] No duplicated words
-    - [ ] Has 3 incorrect and 1 correct answer to each question, and also it has I don't know or not sure 
-    - [ ] No duplicated answer in each question
+    - [x] Select new words randomly
+    - [x] No duplicated words
+    - [x] Has 3 incorrect and 1 correct answer to each question, and also it has I don't know or not sure 
+    - [x] No duplicated answer in each question
     - [ ] Present Quiz-re by param(Quiz set)
   - Quiz-re: Quiz words which user answered wrong or the user did know in Quiz for new words)
   - Score: Present correct and incorrect answers from the Quiz
-    - [ ] Present score
-    - [ ] Present correct and incorrect answer list
+    - [x] Present score
+    - [x] Present correct and incorrect answer list
       - [ ] Has text: word and meaning(short format)
     - Link to Simple Words List
       - [ ] Transfer Words List set to Words List and Link to Quiz-re
     - Link to Quiz-re
-      - [ ] Transfer Quiz set to Quiz and Link to Quiz-re
+      - [x] Transfer Quiz set to Quiz and Link to Quiz-re
 - Record
   - Quiz Record: same as Score by each Quiz
     - [ ] Simple List for Record
@@ -64,4 +64,5 @@
 - Testing
   - [x] Set the test
   - [x] First testing
-  - [ ] Mock Http test
+  - [x] Mock Http test
+  - [x] Service test
