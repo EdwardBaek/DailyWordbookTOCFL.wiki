@@ -66,3 +66,4 @@
   - [x] First testing
   - [x] Mock Http test
   - [x] Service test
+  - [ ] Component test
