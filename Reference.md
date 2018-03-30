@@ -2,6 +2,16 @@
 * Refer [5 step method to make test-driven development and unit testing easy by Jani Hartikainen](https://codeutopia.net/blog/2016/10/10/5-step-method-to-make-test-driven-development-and-unit-testing-easy)
 > [Korean version-[번역]쉬운 테스트 주도 개발과 단위 테스트를 위한 5단계 방법론](https://medium.com/@cmygray/%EB%B2%88%EC%97%AD-%EC%89%AC%EC%9A%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A3%BC%EB%8F%84-%EA%B0%9C%EB%B0%9C%EA%B3%BC-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%9C%84%ED%95%9C-5%EB%8B%A8%EA%B3%84-%EB%B0%A9%EB%B2%95%EB%A1%A0-b82fea6c8d90)
 
+* Refer [Test Doubles — Fakes, Mocks and Stubs.](https://blog.pragmatists.com/test-doubles-fakes-mocks-and-stubs-1a7491dfa3da)
+
+### Dependency
+
+* Refer [Mocking Dependencies in Angular by Jon Caris](https://www.ng-conf.org/mocking-dependencies-angular/)
+* Refer [TESTING ANGULAR 2+ SERVICES WITH DEPENDENCIES](https://kirjai.com/testing-angular-services-with-dependencies/)
+
+### Usage of Jasmine
+
+* Refer  [Jasmine Doc](https://jasmine.github.io/2.0/introduction.html)
 
 
 # Angular
