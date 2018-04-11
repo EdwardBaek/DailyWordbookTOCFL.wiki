@@ -62,8 +62,11 @@
   - [ ] Data set Design
 
 - Testing
-  - [x] Set the test
-  - [x] First testing
-  - [x] Mock Http test
-  - [x] Service test
-  - [ ] Component test
+  - [x] Set the Test
+  - [x] First Test
+  - [x] Mock Http Test
+  - [x] Async Function Test
+  - [x] Service Test
+    - [x] Word Data Service
+    - [x] Quiz Service
+  - [ ] Component Test
