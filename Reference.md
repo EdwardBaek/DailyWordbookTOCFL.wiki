@@ -16,6 +16,14 @@
 
 # Angular
 
+## Tutorial
+
+### Guid Get started
+https://angular.io/guide/quickstart
+
+### Tutorial Heroes Live example
+https://stackblitz.com/angular/bqdjjpbpyae
+
 ## Angular Function
 
 * Refer [Angular Document - Animation](https://angular.io/guide/animations)
@@ -23,6 +31,16 @@
 ### Listening Window Scroll Event
 
 * Refer [Tracking scroll position and notifying other components about it](https://stackoverflow.com/questions/36468318/tracking-scroll-position-and-notifying-other-components-about-it)
+
+### ansync await
+Damir's Corner.
+Angular Tutorial with Async and Await
+http://www.damirscorner.com/blog/posts/20170127-Angular2TutorialWithAsyncAndAwait.html
+
+### http promise
+ANGULAR2: HTTP SIMPLE GET USING PROMISES IN ANGULAR 2 APPLICATION
+https://hassantariqblog.wordpress.com/2016/12/03/angular2-http-simple-get-using-promises-in-angular-2-application/
+
 
 
 ## Angular Testing
@@ -56,3 +74,16 @@
 
 - CSS Color Converter Page - [Color Converter - w3schools](https://www.w3schools.com/colors/colors_converter.asp)
 - Color Hex Codes - [MUI - lightweight CSS framework](https://www.muicss.com/docs/v1/getting-started/colors)
+
+
+# Commit
+
+## Commit Message
+
+* [Joel Parker Henderson - how to write a good git commit message (GitHub)](https://github.com/joelparkerhenderson/git_commit_message/blob/master/README.md).
+
+* [Commit Verbs 101: why I like to use this and why you should also like it. - Daniel Torres](https://medium.com/@danielfeelfine/commit-verbs-101-why-i-like-to-use-this-and-why-you-should-also-like-it-d3ed2689ef70)
+
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+
+
